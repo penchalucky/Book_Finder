@@ -3,7 +3,7 @@
 A simple React + Vite web app that allows users to search for books using the **Open Library API**.
 
 🔗 **Live Demo:** [[https://book-finder-project.netlify.app/]
-💻 **GitHub Repo:** [https://github.com/your-username/book-finder] 
+💻 **GitHub Repo:** [[[https://github.com/your-username/book-finder](https://github.com/penchalucky/Book_Finder.git)] 
 
 ---
 
